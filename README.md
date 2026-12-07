@@ -1,4 +1,10 @@
 # MONEY-SPLIT-ESTIMATOR-AND-DEBT-CALCULATOR
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Language-Python-3776AB-undefined?style=for-the-badge" alt="Language-Python-3776AB">
+  <img src="https://img.shields.io/badge/Interface-CLI-536878-undefined?style=for-the-badge" alt="Interface-CLI-536878">
+  <img src="https://img.shields.io/badge/Algorithm-Greedy%20Settlement-7B61FF-undefined?style=for-the-badge" alt="Algorithm-Greedy Settlement-7B61FF">
+</p>
 🚀 Overview
 
 Expense Splitter is a Python-based application built to make group expense management simple, fast, and accurate. It helps users track shared expenses, calculate fair individual contributions, and minimize repayment complexity through optimized debt settlement.
